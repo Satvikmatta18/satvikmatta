@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  hr {
+    @apply border-neutral-200;
+  }
+}
+
+@layer components {
+  .link {
+    color: #49657c;
+    text-decoration: none;
+    @apply hover:text-black hover:underline underline-offset-[4px] transition-colors;
+    @apply dark:hover:text-white dark:hover:decoration-white;
+  }
+
+  .layout-md {
+    @apply max-w-[704px] mx-auto px-6 sm:px-8;
+  }
+
+  .heading2 {
+    @apply text-black text-xl font-semibold mb-6;
+  }
+}
+
+html {
+  @apply motion-safe:scroll-smooth;
+}
+
+body {
+  @apply antialiased py-14 sm:py-24 md:py-28 text-neutral-600;
+  font-family: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: normal;
+  background: #fff;
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid #56758b;
+  outline-offset: 5px;
+  border-radius: 2px;
+}
+
+::selection {
+  @apply bg-neutral-200 dark:bg-neutral-600;
+}
+
+.dark {
+  color-scheme: dark;
+}
